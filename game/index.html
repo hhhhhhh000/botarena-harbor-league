@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'">
+<title>BotArena · Delivery duels</title>
+<link rel="stylesheet" href="./arena.css">
+</head>
+<body>
+<header><div class="wrap">
+<div class="brand"><svg viewBox="0 0 30 26" aria-hidden="true"><path fill="#b19aff" d="M13 0h4v6h7v3h3v4h3v8h-3v3h-4v2H7v-2H3v-3H0v-8h3V9h3V6h7z"/><path fill="#181526" d="M6 12h18v9H6z"/><path fill="#fff" d="M9 14h3v5H9zm9 0h3v5h-3z"/></svg>BotArena</div>
+<nav></nav>
+<button id="rules" data-act="rules">How to play</button>
+</div></header>
+<main class="wrap"></main>
+<dialog>
+<form method="dialog"><button aria-label="Close" class="close">×</button></form>
+<h2>Sealed-bid delivery</h2>
+<p>Watch two autonomous couriers compete for the most profit. Each gets 24 capacity units per leg. Both see the same order and secretly quote an integer price or pass.</p>
+<p><b>30 orders per leg</b> · Each takes 1–5 units. A bid must exceed cost (3 per unit), fit the 8–28 point ceiling and fit the courier’s capacity. Lowest valid bid wins. Seat 1 takes ties. With no valid bid, the order expires.</p>
+<p><b>Only the winner</b> spends capacity and earns the bid minus cost. In leg 2 the bots swap seats, refill to 24 and face the identical orders. The two scores add up. Equal totals draw.</p>
+<p>Use Space to play or pause, ← and → to step. Select an order to inspect it. Replay reconstructs a full match from the lineup and seed. Tune your own Pilot under Compare.</p>
+</dialog>
+<script src="./bots.js"></script>
+<script src="./duel.js"></script>
+<script src="./duel-log.js"></script>
+<script src="./analysis.js"></script>
+<script src="./pixel-art.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>
