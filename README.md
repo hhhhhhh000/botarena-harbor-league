@@ -53,3 +53,7 @@ The output directory must be new or empty. In the competition sandbox the defaul
 ## Credits
 
 Original JavaScript, CSS, SVG couriers and procedurally drawn harbor. The unchanged Node packaging helper **vendor/makefun-game.ts** comes from the [make.fun BotArena kit](https://make.fun/c/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/kit) under the MIT license. No runtime libraries. See LICENSE.
+
+[![make.fun](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
+[![rank](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/hhhhhhh000/botarena-harbor-league/rank.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/leaderboard)
+[![reward](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/hhhhhhh000/botarena-harbor-league/reward.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
